@@ -7,7 +7,7 @@ A DevOps project where a website is **built and published automatically** every 
 ![DevOps learning map](screenshots/DevOps-learning-map.jpeg)
 
 **Pipeline used in this project**
-![Project pipeline](screenshots/CI-CD PIPELINE.jpeg)
+![Project pipeline](screenshots/CI-CD-PIPELINE.jpeg)
 
 ## What this project does
 1. Code is taken from GitHub.
@@ -49,19 +49,19 @@ A DevOps project where a website is **built and published automatically** every 
 
 ## Screenshots (from my own servers)
 **Tomcat started on the web server**
-![Tomcat started](screenshots/1-tomcat-started.jpg)
+![Tomcat started](screenshots/Tomcat-started.png)
 
 **Java and Maven installed on the Jenkins server**
-![Maven setup](screenshots/3-maven-java-setup.jpg)
+![Maven setup](screenshots/maven-java-setup.png)
 
 **Jenkins build and deployment successful**
-![Jenkins success](screenshots/2-jenkins-build-success.jpg)
+![Jenkins success](screenshots/Jenkins-build-success.png)
 
 **Tomcat Manager showing the deployed app `maven-demo-1.0`**
-![Tomcat manager](screenshots/4-tomcat-manager.jpg)
+![Tomcat manager](screenshots/Tomcat-Manager.png)
 
 **Live website**
-![Live website](screenshots/5-live-website.jpg)
+![Live website](screenshots/live-website.jpeg)
 
 ## My role in this project
 Although this is a simple demo application, I set up and ran the **whole pipeline myself**: cloud servers, software installation, the Jenkins job, the Maven build and the deployment to Tomcat. I understand every step of how the code goes from GitHub to a live website.
