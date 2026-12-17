@@ -4,10 +4,10 @@ A DevOps project where a website is **built and published automatically** every 
 
 ## Overview
 **Topics I learned and how they connect**
-![DevOps learning map](screenshots/0-devops-learning-map.png)
+![DevOps learning map](screenshots/DevOps-learning-map.jpeg)
 
 **Pipeline used in this project**
-![Project pipeline](screenshots/0b-project-pipeline.png)
+![Project pipeline](screenshots/CI-CD PIPELINE.jpeg)
 
 ## What this project does
 1. Code is taken from GitHub.
